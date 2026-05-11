@@ -83,6 +83,12 @@ During development, I worked on solving:
 
 <img width="567" height="246" alt="image" src="https://github.com/user-attachments/assets/4c80a0e0-d7c9-497b-8bfd-1c82b951f3b0" /> 
 
+
+# 🚀 Live Demo
+
+🔗 zerotouchhotel.netlify.app
+
+
 ## 📈 Future Improvements
 
 * 🤖 AI-based hotel automation
